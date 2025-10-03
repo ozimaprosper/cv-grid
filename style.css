@@ -1,0 +1,48 @@
+ <style>
+ *{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+ }     
+ .main div{
+        display: grid;
+        gap: 30px;
+        font-size: 40px;
+        align-content: center;
+        grid-template-columns: auto;
+
+        
+        
+    
+        
+      } 
+      @media (max-width: 768px)
+
+    .second{
+        font-size: 50px;
+        background-color: white;
+      }
+     .name{
+      font-size: 40px;
+      color: brown; 
+     }
+
+     .container{
+     
+      background-color: rgb(196, 129, 53);
+      
+    
+     }
+
+     .image{
+      border: solid;
+      height: 250px;
+      width: 250px;
+      margin: 5px;
+     }
+     .reference{
+      font-weight: bold;
+      font-style: italic;
+     }
+
+</style>
